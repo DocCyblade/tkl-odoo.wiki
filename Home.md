@@ -3,7 +3,7 @@ Welcome to the tkl-nomadic-odoo wiki!
 Nothing here yet but this header, but welcome.
 
 Up to Version 6.x. 8-29-15  SED is working to update openuser (db) password entry in openerp-server.conf
-However, the db user itself (openuser) not being updated as yet.
+However, the db user itself (openuser) not being updated as yet.  (Generally working now 9-1-15)  V 7x
 
 Version RC5.5 Aug 22, 2015
 (Trying to get SED to work Properly)
