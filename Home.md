@@ -5,20 +5,16 @@ Nothing here yet but this header, but welcome.
 Up to Version 6.x. 8-29-15  SED is working to update openuser (db) password entry in openerp-server.conf
 However, the db user itself (openuser) not being updated as yet.
 
-Version 5.5 Aug 22, 2011 1:49 Mountain Time
+Version RC5.5 Aug 22, 2015
 (Trying to get SED to work Properly)
 Testing Loading into odoo.tmp and odoo directories both
-Probably did not do to the Admin File as yet.
+Double Check Executables:  Seems to all be set.
+Version RC 6x
+SED commands Massaged to start working.
 
-Double Check Executables.
+**List of Python Dependencies for Odoo**  9-1-15
 
-SED commands Massaged
-
-
-List of Python Dependencies for Odoo
-9-1-15
-
-Module	Reference	Sequence	Source	Version
+**Module	Reference	Sequence	Source	Version**
 
 * python-psycopg2 	Odoo says - the most popular PostgreSQL adapter for the Python programming language.	1	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
 * python-lxml 	lxml is the most feature-rich and easy-to-use library for working with XML and HTML in the Python language.	2	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
