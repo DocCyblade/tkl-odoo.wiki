@@ -18,6 +18,8 @@ SED commands Massaged
 List of Python Dependencies for Odoo
 9-1-15
 
+
+
 Module	Reference	Sequence	Source	Version
 python-psycopg2 	Odoo says - the most popular PostgreSQL adapter for the Python programming language.	1	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
 python-lxml 	lxml is the most feature-rich and easy-to-use library for working with XML and HTML in the Python language.	2	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
