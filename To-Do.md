@@ -5,9 +5,10 @@ Paul - Fri, 2015/08/14 - 23:20.
 
 
 adjust these as suits your setup. They work as is for 64bit v13.0 TKL
-ARCH=amd64
-REL=wheezy
-VER=0.12.2.1
+
+* ARCH=amd64
+* REL=wheezy
+* VER=0.12.2.1
 
 wget http://download.gna.org/project/wkhtmltopdf/${VER}/wkhtmltox-${VER}_linux-${REL}-${ARCH}.deb
 deb -i --force-depends wkhtmltox-*.deb
