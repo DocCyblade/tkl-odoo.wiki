@@ -1,16 +1,7 @@
 Welcome to the tkl-nomadic-odoo wiki!
 
-Nothing here yet but this header, but welcome.
-
-Up to Version 6.x. 8-29-15  SED is working to update openuser (db) password entry in openerp-server.conf
-However, the db user itself (openuser) not being updated as yet.  (Generally working now 9-1-15)  V 7x
-
-Version RC5.5 Aug 22, 2015
-(Trying to get SED to work Properly)
-Testing Loading into odoo.tmp and odoo directories both
-Double Check Executables:  Seems to all be set.
-Version RC 6x
-SED commands Massaged to start working.
+Latest Build:  Tagged TKL Odoo RC 1
+https://github.com/l-arnold/tkl-nomadic-odoo/commit/682a82d5a9c1dabe61e6063999750c2ff109c5ed
 
 **List of Python Dependencies for Odoo**  9-1-15
 
@@ -102,5 +93,4 @@ SED commands Massaged to start working.
 * python-libxslt1	Python bindings for XSLT transformation library	3.95	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
 * xfonts-base	HTML to PDF Library for Encapsulation	74	http://www.turnkeylinux.org/forum/general/20150402/installing-odoo-step-step-tkl	Odoo 8 Dependencies
 * wkhtmltox	HTML to PDF Library for Encapsulation	75	http://www.turnkeylinux.org/forum/general/20150402/installing-odoo-step-step-tkl	Odoo 8 Dependencies
-
 
