@@ -3,6 +3,8 @@ Welcome to the tkl-nomadic-odoo wiki!
 Latest Build:  Tagged TKL Odoo RC 1
 https://github.com/l-arnold/tkl-nomadic-odoo/commit/682a82d5a9c1dabe61e6063999750c2ff109c5ed
 
+Test ISO available under files at:  https://sourceforge.net/projects/tklnomadicodoo
+
 **List of Python Dependencies for Odoo**  9-1-15
 
 **Module	Reference	Sequence	Source	Version**
