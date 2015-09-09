@@ -8,4 +8,4 @@ a2ensite odoo-12325.conf
 
 This will give both Ports HTTP://(domain):12325 and HTTPS://(domain):12324 WebConsoles on your working Odoo System.
 
-Part of the WebConsole is also a "base Apache" 
+Part of the WebConsole is also a "base Apache" Web Server which, in addition to quick tabs, has the prototype of a documentation system.  This can be used as needed for your operations.
