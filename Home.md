@@ -1,6 +1,10 @@
 Welcome to the tkl-nomadic-odoo wiki!
 
-Latest Build:  Tagged TKL Odoo Beta 1
+Latest Build:  
+tagged TKL Odoo Beta 2
+at Git marker c97e855da6f3444f0ea7d2746c8ffc55c117e31b
+
+Tagged TKL Odoo Beta 1
 Test ISO available under files at:  https://sourceforge.net/projects/tklnomadicodoo
 
 **List of Python Dependencies for Odoo**  9-1-15
@@ -93,4 +97,3 @@ Test ISO available under files at:  https://sourceforge.net/projects/tklnomadico
 * python-libxslt1	Python bindings for XSLT transformation library	3.95	https://doc.odoo.com/install/linux/server/#installing-the-required-packages	Odoo 8 Dependencies
 * xfonts-base	HTML to PDF Library for Encapsulation	74	http://www.turnkeylinux.org/forum/general/20150402/installing-odoo-step-step-tkl	Odoo 8 Dependencies
 * wkhtmltox	HTML to PDF Library for Encapsulation	75	http://www.turnkeylinux.org/forum/general/20150402/installing-odoo-step-step-tkl	Odoo 8 Dependencies
-
