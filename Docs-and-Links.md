@@ -4,6 +4,7 @@ Odoo Information:
 
 * Good Odoo Info Site (Odoohub) https://odoohub.wordpress.com/
 (above provides links to)
+
 * Official odoo v8 docs (included with github source code) https://github.com/odoo/odoo/tree/8.0/doc
 * Official future odoo v8 docs (Developer tutorial/reference/api & Designer tutorial) https://github.com/odoo-dev/odoo/tree/8.0-newnewdoc-xmo/doc
 * Odoo v8 database scheme (Thanks go to Borut Jures for his work)  http://useopenerp.com/v8
